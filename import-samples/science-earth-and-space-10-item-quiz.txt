@@ -1,0 +1,53 @@
+# LIKHA module import file
+# Use Module Library > Import Module+Quiz, then select this .txt file.
+# Format:
+# SUBJECT must match an existing subject name or id in data/subjects.txt.
+# Quiz format is number|question|Option A|Option B|Option C|Option D|Correct Answer Letter
+
+SUBJECT=SCIENCE
+TITLE=SCIENCE Module 2: Earth and Space
+DESCRIPTION=Basic lesson about Earth, the Sun, the Moon, rotation, revolution, and simple weather patterns.
+
+CONTENT_START
+SCIENCE Module 2: Earth and Space
+
+Learning Goals
+1. Describe Earth as a planet in the Solar System.
+2. Explain the difference between rotation and revolution.
+3. Identify the Sun as the main source of light and heat for Earth.
+4. Describe the Moon as Earth's natural satellite.
+5. Recognize basic weather patterns and what causes day and night.
+
+Mini Lesson
+Earth is the planet where we live. It is part of the Solar System, a group of planets and other objects that move around the Sun. The Sun is a star. It gives Earth light and heat, making life possible.
+
+Earth moves in two important ways. Rotation is Earth's spinning movement on its axis. One full rotation takes about 24 hours and causes day and night. Revolution is Earth's movement around the Sun. One full revolution takes about 365 days and causes one year.
+
+The Moon is Earth's natural satellite. It does not make its own light. We see the Moon because sunlight reflects from its surface. The Moon also appears to change shape during the month. These changing shapes are called phases of the Moon.
+
+Weather describes the condition of the air at a certain place and time. Weather can be sunny, cloudy, rainy, windy, or stormy. The Sun heats Earth's surface unevenly, and this helps create wind and weather changes.
+
+Key Terms
+- Sun: the star at the center of our Solar System
+- Planet: a large object that moves around a star
+- Rotation: spinning on an axis
+- Revolution: moving around another object
+- Moon: Earth's natural satellite
+- Weather: condition of the atmosphere at a certain time and place
+
+Review
+Earth rotates to make day and night. Earth revolves around the Sun to complete one year. The Moon reflects sunlight. Weather changes because of heat, air, water, and wind.
+CONTENT_END
+
+QUIZ_START
+1|What is the main source of light and heat for Earth?|The Moon|The Sun|The clouds|The ocean|B
+2|What movement of Earth causes day and night?|Rotation|Revolution|Reflection|Evaporation|A
+3|About how long does one full rotation of Earth take?|12 hours|24 hours|30 days|365 days|B
+4|What is Earth's movement around the Sun called?|Rotation|Revolution|Condensation|Erosion|B
+5|About how long does Earth take to complete one revolution around the Sun?|1 day|7 days|30 days|365 days|D
+6|What is the Moon?|A star|Earth's natural satellite|A planet larger than Earth|A cloud of gas|B
+7|Why can we see the Moon from Earth?|It makes its own light|It reflects sunlight|It is always burning|It is closer than clouds|B
+8|What do we call the changing shapes of the Moon that we see during the month?|Moon phases|Moon shadows|Moon seasons|Moon weather|A
+9|Which word describes the condition of the air at a certain place and time?|Climate|Weather|Gravity|Orbit|B
+10|Which of the following is an example of weather?|Sunny|Planet|Satellite|Axis|A
+QUIZ_END

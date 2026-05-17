@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=ENGLISH
+TITLE=Grade 1 ENGLISH Module: Simple Sentences
+DESCRIPTION=Grade 1 ENGLISH lesson about Simple Sentences; students learn to write complete sentences with naming and action parts.
+
+CONTENT_START
+ENGLISH - Grade 1: Simple Sentences
+
+Learning Goals
+1. Understand the main idea of Simple Sentences.
+2. Practice how to write complete sentences with naming and action parts.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 1 learners study Simple Sentences. In this lesson, students learn to write complete sentences with naming and action parts. The key term is "sentence", which means a group of words that tells a complete idea.
+
+Important Example
+The child reads. is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Name who or what.
+2. Tell what happens.
+3. End with punctuation.
+
+Common Mistake to Avoid
+Avoid this misconception: a sentence does not need a complete idea. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to read, write, and communicate ideas clearly. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can write clear simple sentences.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|write complete sentences with naming and action parts|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|sentence|Random guess|Unrelated topic|Page number|A
+3|What does "sentence" mean in this module?|A decoration in the lesson|A classroom rule only|a group of words that tells a complete idea|A type of quiz score|C
+4|Which example fits the lesson topic?|The child reads.|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|a sentence does not need a complete idea|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|name who or what|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "name who or what"?|tell what happens|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|end with punctuation|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can write clear simple sentences|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this ENGLISH lesson useful for Grade 1?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

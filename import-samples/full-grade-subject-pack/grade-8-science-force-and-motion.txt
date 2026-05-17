@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=SCIENCE
+TITLE=Grade 8 SCIENCE Module: Force and Motion
+DESCRIPTION=Grade 8 SCIENCE lesson about Force and Motion; students learn to describe how pushes and pulls change motion.
+
+CONTENT_START
+SCIENCE - Grade 8: Force and Motion
+
+Learning Goals
+1. Understand the main idea of Force and Motion.
+2. Practice how to describe how pushes and pulls change motion.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 8 learners study Force and Motion. In this lesson, students learn to describe how pushes and pulls change motion. The key term is "force", which means a push or pull on an object.
+
+Important Example
+Kicking a ball to make it move is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Identify the force.
+2. Observe direction.
+3. Describe the change in motion.
+
+Common Mistake to Avoid
+Avoid this misconception: an object changes speed without any force. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to observe evidence and explain natural patterns. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can connect force, speed, and direction.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|describe how pushes and pulls change motion|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|force|Random guess|Unrelated topic|Page number|A
+3|What does "force" mean in this module?|A decoration in the lesson|A classroom rule only|a push or pull on an object|A type of quiz score|C
+4|Which example fits the lesson topic?|kicking a ball to make it move|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|an object changes speed without any force|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|identify the force|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "identify the force"?|observe direction|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|describe the change in motion|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can connect force, speed, and direction|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this SCIENCE lesson useful for Grade 8?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

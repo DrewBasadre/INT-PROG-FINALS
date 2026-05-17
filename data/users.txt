@@ -1,0 +1,5 @@
+user-c8c3d098|DCA|Kindergarten|1-4|DDD|DDDD|2026-05-18
+user-dde7dd09|Drew Clarence A. Basadre|Grade 7|1-4|DCA|Drew|2026-05-18
+user-sample|Student|Grade 6|Section A|student|student123|2026-05-06
+user-9570a8ec|eew|Kindergarten|eew|wwee|eeee|2026-05-18
+user-065dd460|DDD1|Kindergarten|DDD|1DDD|DDDD|2026-05-18

@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=FILIPINO
+TITLE=Grade 7 FILIPINO Module: Alamat at Epiko
+DESCRIPTION=Grade 7 FILIPINO lesson about Alamat at Epiko; students learn to suriin ang tauhan, kabayanihan, at paniniwala sa akda.
+
+CONTENT_START
+FILIPINO - Grade 7: Alamat at Epiko
+
+Learning Goals
+1. Understand the main idea of Alamat at Epiko.
+2. Practice how to suriin ang tauhan, kabayanihan, at paniniwala sa akda.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 7 learners study Alamat at Epiko. In this lesson, students learn to suriin ang tauhan, kabayanihan, at paniniwala sa akda. The key term is "epiko", which means mahabang tulang pasalaysay tungkol sa kabayanihan.
+
+Important Example
+Kuwento ng bayani na may pambihirang lakas is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Kilalanin ang bayani.
+2. Itala ang pagsubok.
+3. Ipaliwanag ang pagpapahalaga.
+
+Common Mistake to Avoid
+Avoid this misconception: ang epiko ay laging balita. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to gumamit ng malinaw na pagbasa, pagsulat, at pagsusuri. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, nakauunawa ang mag-aaral ng katangian ng epiko.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|suriin ang tauhan, kabayanihan, at paniniwala sa akda|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|epiko|Random guess|Unrelated topic|Page number|A
+3|What does "epiko" mean in this module?|A decoration in the lesson|A classroom rule only|mahabang tulang pasalaysay tungkol sa kabayanihan|A type of quiz score|C
+4|Which example fits the lesson topic?|kuwento ng bayani na may pambihirang lakas|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|ang epiko ay laging balita|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|kilalanin ang bayani|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "kilalanin ang bayani"?|itala ang pagsubok|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|ipaliwanag ang pagpapahalaga|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|nakauunawa ang mag-aaral ng katangian ng epiko|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this FILIPINO lesson useful for Grade 7?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

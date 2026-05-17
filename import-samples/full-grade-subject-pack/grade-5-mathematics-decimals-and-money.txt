@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=MATHEMATICS
+TITLE=Grade 5 MATHEMATICS Module: Decimals and Money
+DESCRIPTION=Grade 5 MATHEMATICS lesson about Decimals and Money; students learn to read, compare, and add decimals to hundredths.
+
+CONTENT_START
+MATHEMATICS - Grade 5: Decimals and Money
+
+Learning Goals
+1. Understand the main idea of Decimals and Money.
+2. Practice how to read, compare, and add decimals to hundredths.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 5 learners study Decimals and Money. In this lesson, students learn to read, compare, and add decimals to hundredths. The key term is "decimal point", which means a mark separating whole numbers from parts of a whole.
+
+Important Example
+P12.75 means twelve pesos and seventy-five centavos is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Line up decimal points.
+2. Compare tenths then hundredths.
+3. Add or subtract by place value.
+
+Common Mistake to Avoid
+Avoid this misconception: 0.6 is always smaller than 0.45 because 6 is smaller than 45. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to solve problems accurately and explain each step. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can solve simple money and measurement problems.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|read, compare, and add decimals to hundredths|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|decimal point|Random guess|Unrelated topic|Page number|A
+3|What does "decimal point" mean in this module?|A decoration in the lesson|A classroom rule only|a mark separating whole numbers from parts of a whole|A type of quiz score|C
+4|Which example fits the lesson topic?|P12.75 means twelve pesos and seventy-five centavos|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|0.6 is always smaller than 0.45 because 6 is smaller than 45|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|line up decimal points|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "line up decimal points"?|compare tenths then hundredths|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|add or subtract by place value|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can solve simple money and measurement problems|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this MATHEMATICS lesson useful for Grade 5?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

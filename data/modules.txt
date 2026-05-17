@@ -1,0 +1,5 @@
+# id|subjectId|title|description|contentFile|createdAt|updatedAt
+math-m1|mathematics|MATH Module 1|Numbers, operations, and short problem solving.|math-m1-numbers.txt|2026-05-06|2026-05-06
+sci-m1|science|SCIENCE Module 1|Human body systems and basic health concepts.|sci-m1-human-body.txt|2026-05-06|2026-05-06
+fil-m1|filipino|FIL Module 1|Pagbasa, pag-unawa, at wastong gamit ng salita.|fil-m1-pagbasa.txt|2026-05-06|2026-05-06
+eng-m1|english|ENG Module 1|Reading comprehension and vocabulary practice.|eng-m1-reading.txt|2026-05-06|2026-05-06

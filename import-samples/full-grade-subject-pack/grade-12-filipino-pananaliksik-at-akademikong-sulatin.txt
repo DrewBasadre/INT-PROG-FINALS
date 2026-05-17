@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=FILIPINO
+TITLE=Grade 12 FILIPINO Module: Pananaliksik at Akademikong Sulatin
+DESCRIPTION=Grade 12 FILIPINO lesson about Pananaliksik at Akademikong Sulatin; students learn to bumuo ng tanong, datos, at organisadong ulat.
+
+CONTENT_START
+FILIPINO - Grade 12: Pananaliksik at Akademikong Sulatin
+
+Learning Goals
+1. Understand the main idea of Pananaliksik at Akademikong Sulatin.
+2. Practice how to bumuo ng tanong, datos, at organisadong ulat.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 12 learners study Pananaliksik at Akademikong Sulatin. In this lesson, students learn to bumuo ng tanong, datos, at organisadong ulat. The key term is "sanggunian", which means pinagmulan ng impormasyong ginamit.
+
+Important Example
+Aklat o artikulong ginamit sa ulat is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Bumuo ng tanong.
+2. Mangalap ng datos.
+3. Isulat ang ulat.
+
+Common Mistake to Avoid
+Avoid this misconception: hindi kailangang banggitin ang pinagkunan. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to gumamit ng malinaw na pagbasa, pagsulat, at pagsusuri. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, nakagagawa ang mag-aaral ng payak na pananaliksik.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|bumuo ng tanong, datos, at organisadong ulat|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|sanggunian|Random guess|Unrelated topic|Page number|A
+3|What does "sanggunian" mean in this module?|A decoration in the lesson|A classroom rule only|pinagmulan ng impormasyong ginamit|A type of quiz score|C
+4|Which example fits the lesson topic?|aklat o artikulong ginamit sa ulat|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|hindi kailangang banggitin ang pinagkunan|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|bumuo ng tanong|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "bumuo ng tanong"?|mangalap ng datos|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|isulat ang ulat|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|nakagagawa ang mag-aaral ng payak na pananaliksik|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this FILIPINO lesson useful for Grade 12?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

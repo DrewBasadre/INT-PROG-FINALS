@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=FILIPINO
+TITLE=Grade 2 FILIPINO Module: Uri ng Pangungusap
+DESCRIPTION=Grade 2 FILIPINO lesson about Uri ng Pangungusap; students learn to makilala ang pangungusap na pasalaysay, patanong, pautos, at padamdam.
+
+CONTENT_START
+FILIPINO - Grade 2: Uri ng Pangungusap
+
+Learning Goals
+1. Understand the main idea of Uri ng Pangungusap.
+2. Practice how to makilala ang pangungusap na pasalaysay, patanong, pautos, at padamdam.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 2 learners study Uri ng Pangungusap. In this lesson, students learn to makilala ang pangungusap na pasalaysay, patanong, pautos, at padamdam. The key term is "patanong", which means pangungusap na nagtatanong.
+
+Important Example
+Saan ka pupunta? is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Basahin ang pangungusap.
+2. Hanapin ang bantas.
+3. Tukuyin ang layunin.
+
+Common Mistake to Avoid
+Avoid this misconception: ang patanong ay laging nagtatapos sa tuldok. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to gumamit ng malinaw na pagbasa, pagsulat, at pagsusuri. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, nakagagamit ang mag-aaral ng angkop na bantas.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|makilala ang pangungusap na pasalaysay, patanong, pautos, at padamdam|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|patanong|Random guess|Unrelated topic|Page number|A
+3|What does "patanong" mean in this module?|A decoration in the lesson|A classroom rule only|pangungusap na nagtatanong|A type of quiz score|C
+4|Which example fits the lesson topic?|Saan ka pupunta?|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|ang patanong ay laging nagtatapos sa tuldok|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|basahin ang pangungusap|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "basahin ang pangungusap"?|hanapin ang bantas|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|tukuyin ang layunin|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|nakagagamit ang mag-aaral ng angkop na bantas|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this FILIPINO lesson useful for Grade 2?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

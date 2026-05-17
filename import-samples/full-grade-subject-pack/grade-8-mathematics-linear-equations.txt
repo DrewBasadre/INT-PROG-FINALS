@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=MATHEMATICS
+TITLE=Grade 8 MATHEMATICS Module: Linear Equations
+DESCRIPTION=Grade 8 MATHEMATICS lesson about Linear Equations; students learn to solve one-variable equations using inverse operations.
+
+CONTENT_START
+MATHEMATICS - Grade 8: Linear Equations
+
+Learning Goals
+1. Understand the main idea of Linear Equations.
+2. Practice how to solve one-variable equations using inverse operations.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 8 learners study Linear Equations. In this lesson, students learn to solve one-variable equations using inverse operations. The key term is "variable", which means a letter that represents an unknown number.
+
+Important Example
+X + 7 = 15 has the solution x = 8 is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Isolate the variable.
+2. Use inverse operations.
+3. Check the solution.
+
+Common Mistake to Avoid
+Avoid this misconception: whatever is done to one side does not affect the other side. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to solve problems accurately and explain each step. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can solve and verify simple equations.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|solve one-variable equations using inverse operations|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|variable|Random guess|Unrelated topic|Page number|A
+3|What does "variable" mean in this module?|A decoration in the lesson|A classroom rule only|a letter that represents an unknown number|A type of quiz score|C
+4|Which example fits the lesson topic?|x + 7 = 15 has the solution x = 8|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|whatever is done to one side does not affect the other side|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|isolate the variable|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "isolate the variable"?|use inverse operations|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|check the solution|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can solve and verify simple equations|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this MATHEMATICS lesson useful for Grade 8?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

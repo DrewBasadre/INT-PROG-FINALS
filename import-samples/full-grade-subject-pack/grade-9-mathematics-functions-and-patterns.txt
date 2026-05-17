@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=MATHEMATICS
+TITLE=Grade 9 MATHEMATICS Module: Functions and Patterns
+DESCRIPTION=Grade 9 MATHEMATICS lesson about Functions and Patterns; students learn to represent input-output relationships using tables and rules.
+
+CONTENT_START
+MATHEMATICS - Grade 9: Functions and Patterns
+
+Learning Goals
+1. Understand the main idea of Functions and Patterns.
+2. Practice how to represent input-output relationships using tables and rules.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 9 learners study Functions and Patterns. In this lesson, students learn to represent input-output relationships using tables and rules. The key term is "function", which means a rule that gives exactly one output for each input.
+
+Important Example
+The rule y = 2x gives 6 when x is 3 is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Identify the input.
+2. Apply the rule.
+3. Record the output.
+
+Common Mistake to Avoid
+Avoid this misconception: one input can have many answers in a function. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to solve problems accurately and explain each step. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can compare patterns, tables, and equations.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|represent input-output relationships using tables and rules|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|function|Random guess|Unrelated topic|Page number|A
+3|What does "function" mean in this module?|A decoration in the lesson|A classroom rule only|a rule that gives exactly one output for each input|A type of quiz score|C
+4|Which example fits the lesson topic?|the rule y = 2x gives 6 when x is 3|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|one input can have many answers in a function|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|identify the input|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "identify the input"?|apply the rule|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|record the output|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can compare patterns, tables, and equations|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this MATHEMATICS lesson useful for Grade 9?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

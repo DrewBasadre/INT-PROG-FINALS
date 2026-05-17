@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=FILIPINO
+TITLE=Grade 5 FILIPINO Module: Sanhi at Bunga
+DESCRIPTION=Grade 5 FILIPINO lesson about Sanhi at Bunga; students learn to ipaliwanag ang dahilan at resulta ng pangyayari.
+
+CONTENT_START
+FILIPINO - Grade 5: Sanhi at Bunga
+
+Learning Goals
+1. Understand the main idea of Sanhi at Bunga.
+2. Practice how to ipaliwanag ang dahilan at resulta ng pangyayari.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 5 learners study Sanhi at Bunga. In this lesson, students learn to ipaliwanag ang dahilan at resulta ng pangyayari. The key term is "sanhi", which means dahilan kung bakit nangyari ang isang pangyayari.
+
+Important Example
+Nalanta ang halaman dahil hindi nadiligan is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Hanapin ang pangyayari.
+2. Itanong kung bakit.
+3. Sabihin ang naging resulta.
+
+Common Mistake to Avoid
+Avoid this misconception: ang bunga ang dahilan ng pangyayari. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to gumamit ng malinaw na pagbasa, pagsulat, at pagsusuri. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, nakikilala ang mag-aaral ng sanhi at bunga.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|ipaliwanag ang dahilan at resulta ng pangyayari|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|sanhi|Random guess|Unrelated topic|Page number|A
+3|What does "sanhi" mean in this module?|A decoration in the lesson|A classroom rule only|dahilan kung bakit nangyari ang isang pangyayari|A type of quiz score|C
+4|Which example fits the lesson topic?|Nalanta ang halaman dahil hindi nadiligan|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|ang bunga ang dahilan ng pangyayari|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|hanapin ang pangyayari|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "hanapin ang pangyayari"?|itanong kung bakit|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|sabihin ang naging resulta|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|nakikilala ang mag-aaral ng sanhi at bunga|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this FILIPINO lesson useful for Grade 5?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

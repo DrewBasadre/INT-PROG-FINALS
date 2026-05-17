@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=MATHEMATICS
+TITLE=Grade 6 MATHEMATICS Module: Ratios and Percent
+DESCRIPTION=Grade 6 MATHEMATICS lesson about Ratios and Percent; students learn to describe relationships using ratios, rates, and percents.
+
+CONTENT_START
+MATHEMATICS - Grade 6: Ratios and Percent
+
+Learning Goals
+1. Understand the main idea of Ratios and Percent.
+2. Practice how to describe relationships using ratios, rates, and percents.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 6 learners study Ratios and Percent. In this lesson, students learn to describe relationships using ratios, rates, and percents. The key term is "ratio", which means a comparison of two quantities.
+
+Important Example
+2 red beads for every 3 blue beads is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Identify the two quantities.
+2. Write the comparison in order.
+3. Convert to percent when needed.
+
+Common Mistake to Avoid
+Avoid this misconception: 50 percent means 50 out of 50. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to solve problems accurately and explain each step. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can use ratios in real-life comparisons.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|describe relationships using ratios, rates, and percents|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|ratio|Random guess|Unrelated topic|Page number|A
+3|What does "ratio" mean in this module?|A decoration in the lesson|A classroom rule only|a comparison of two quantities|A type of quiz score|C
+4|Which example fits the lesson topic?|2 red beads for every 3 blue beads|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|50 percent means 50 out of 50|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|identify the two quantities|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "identify the two quantities"?|write the comparison in order|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|convert to percent when needed|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can use ratios in real-life comparisons|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this MATHEMATICS lesson useful for Grade 6?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

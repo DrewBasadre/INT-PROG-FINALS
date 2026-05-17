@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=MATHEMATICS
+TITLE=Grade 2 MATHEMATICS Module: Place Value to 1,000
+DESCRIPTION=Grade 2 MATHEMATICS lesson about Place Value to 1,000; students learn to read, write, and compare three-digit numbers.
+
+CONTENT_START
+MATHEMATICS - Grade 2: Place Value to 1,000
+
+Learning Goals
+1. Understand the main idea of Place Value to 1,000.
+2. Practice how to read, write, and compare three-digit numbers.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 2 learners study Place Value to 1,000. In this lesson, students learn to read, write, and compare three-digit numbers. The key term is "place value", which means the value of a digit based on its position.
+
+Important Example
+406 has 4 hundreds, 0 tens, and 6 ones is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Split the number into hundreds, tens, and ones.
+2. Compare the largest place first.
+3. Write the expanded form.
+
+Common Mistake to Avoid
+Avoid this misconception: the digit 5 always means five ones. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to solve problems accurately and explain each step. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can explain what each digit means.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|read, write, and compare three-digit numbers|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|place value|Random guess|Unrelated topic|Page number|A
+3|What does "place value" mean in this module?|A decoration in the lesson|A classroom rule only|the value of a digit based on its position|A type of quiz score|C
+4|Which example fits the lesson topic?|406 has 4 hundreds, 0 tens, and 6 ones|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|the digit 5 always means five ones|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|split the number into hundreds, tens, and ones|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "split the number into hundreds, tens, and ones"?|compare the largest place first|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|write the expanded form|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can explain what each digit means|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this MATHEMATICS lesson useful for Grade 2?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

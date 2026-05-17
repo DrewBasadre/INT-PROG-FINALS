@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=ENGLISH
+TITLE=Grade 2 ENGLISH Module: Story Elements
+DESCRIPTION=Grade 2 ENGLISH lesson about Story Elements; students learn to identify characters, setting, problem, and ending.
+
+CONTENT_START
+ENGLISH - Grade 2: Story Elements
+
+Learning Goals
+1. Understand the main idea of Story Elements.
+2. Practice how to identify characters, setting, problem, and ending.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 2 learners study Story Elements. In this lesson, students learn to identify characters, setting, problem, and ending. The key term is "character", which means a person, animal, or being in a story.
+
+Important Example
+The girl in a story about school is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Read the story.
+2. Name the characters.
+3. Describe where and when it happens.
+
+Common Mistake to Avoid
+Avoid this misconception: setting means the problem of a story. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to read, write, and communicate ideas clearly. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can retell a story using key elements.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|identify characters, setting, problem, and ending|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|character|Random guess|Unrelated topic|Page number|A
+3|What does "character" mean in this module?|A decoration in the lesson|A classroom rule only|a person, animal, or being in a story|A type of quiz score|C
+4|Which example fits the lesson topic?|the girl in a story about school|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|setting means the problem of a story|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|read the story|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "read the story"?|name the characters|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|describe where and when it happens|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can retell a story using key elements|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this ENGLISH lesson useful for Grade 2?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

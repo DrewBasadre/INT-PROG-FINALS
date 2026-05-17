@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=SCIENCE
+TITLE=Grade 2 SCIENCE Module: Plant Life Cycles
+DESCRIPTION=Grade 2 SCIENCE lesson about Plant Life Cycles; students learn to describe how plants grow and change.
+
+CONTENT_START
+SCIENCE - Grade 2: Plant Life Cycles
+
+Learning Goals
+1. Understand the main idea of Plant Life Cycles.
+2. Practice how to describe how plants grow and change.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 2 learners study Plant Life Cycles. In this lesson, students learn to describe how plants grow and change. The key term is "germination", which means the start of growth when a seed sprouts.
+
+Important Example
+A bean seed growing a small root is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Plant the seed.
+2. Water and observe it.
+3. Record each growth stage.
+
+Common Mistake to Avoid
+Avoid this misconception: plants do not need sunlight. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to observe evidence and explain natural patterns. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can identify seed, sprout, seedling, and adult plant stages.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|describe how plants grow and change|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|germination|Random guess|Unrelated topic|Page number|A
+3|What does "germination" mean in this module?|A decoration in the lesson|A classroom rule only|the start of growth when a seed sprouts|A type of quiz score|C
+4|Which example fits the lesson topic?|a bean seed growing a small root|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|plants do not need sunlight|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|plant the seed|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "plant the seed"?|water and observe it|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|record each growth stage|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can identify seed, sprout, seedling, and adult plant stages|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this SCIENCE lesson useful for Grade 2?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

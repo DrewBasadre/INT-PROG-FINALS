@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=FILIPINO
+TITLE=Grade 1 FILIPINO Module: Pantig at Salita
+DESCRIPTION=Grade 1 FILIPINO lesson about Pantig at Salita; students learn to hatiin ang salita sa pantig at bumuo ng pangungusap.
+
+CONTENT_START
+FILIPINO - Grade 1: Pantig at Salita
+
+Learning Goals
+1. Understand the main idea of Pantig at Salita.
+2. Practice how to hatiin ang salita sa pantig at bumuo ng pangungusap.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 1 learners study Pantig at Salita. In this lesson, students learn to hatiin ang salita sa pantig at bumuo ng pangungusap. The key term is "pantig", which means bahagi ng salita na binibigkas nang isang bagsak.
+
+Important Example
+Ba-ta sa salitang bata is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Bigkasin ang salita.
+2. Palakpakan ang bawat pantig.
+3. Isulat ang paghahati.
+
+Common Mistake to Avoid
+Avoid this misconception: lahat ng salita ay may isang pantig lamang. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to gumamit ng malinaw na pagbasa, pagsulat, at pagsusuri. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, nakapaghahati ang mag-aaral ng salita sa pantig.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|hatiin ang salita sa pantig at bumuo ng pangungusap|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|pantig|Random guess|Unrelated topic|Page number|A
+3|What does "pantig" mean in this module?|A decoration in the lesson|A classroom rule only|bahagi ng salita na binibigkas nang isang bagsak|A type of quiz score|C
+4|Which example fits the lesson topic?|ba-ta sa salitang bata|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|lahat ng salita ay may isang pantig lamang|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|bigkasin ang salita|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "bigkasin ang salita"?|palakpakan ang bawat pantig|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|isulat ang paghahati|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|nakapaghahati ang mag-aaral ng salita sa pantig|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this FILIPINO lesson useful for Grade 1?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

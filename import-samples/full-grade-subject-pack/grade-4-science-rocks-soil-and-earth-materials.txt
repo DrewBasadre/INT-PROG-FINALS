@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=SCIENCE
+TITLE=Grade 4 SCIENCE Module: Rocks, Soil, and Earth Materials
+DESCRIPTION=Grade 4 SCIENCE lesson about Rocks, Soil, and Earth Materials; students learn to identify Earth materials and their uses.
+
+CONTENT_START
+SCIENCE - Grade 4: Rocks, Soil, and Earth Materials
+
+Learning Goals
+1. Understand the main idea of Rocks, Soil, and Earth Materials.
+2. Practice how to identify Earth materials and their uses.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 4 learners study Rocks, Soil, and Earth Materials. In this lesson, students learn to identify Earth materials and their uses. The key term is "mineral", which means a natural solid material found in Earth.
+
+Important Example
+Using sand and gravel to help build roads is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Look at color and texture.
+2. Compare samples.
+3. Describe a possible use.
+
+Common Mistake to Avoid
+Avoid this misconception: all rocks are exactly the same. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to observe evidence and explain natural patterns. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can explain how rocks and soil support daily life.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|identify Earth materials and their uses|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|mineral|Random guess|Unrelated topic|Page number|A
+3|What does "mineral" mean in this module?|A decoration in the lesson|A classroom rule only|a natural solid material found in Earth|A type of quiz score|C
+4|Which example fits the lesson topic?|using sand and gravel to help build roads|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|all rocks are exactly the same|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|look at color and texture|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "look at color and texture"?|compare samples|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|describe a possible use|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can explain how rocks and soil support daily life|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this SCIENCE lesson useful for Grade 4?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

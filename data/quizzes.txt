@@ -1,0 +1,8 @@
+# id|moduleId|question|optionA|optionB|optionC|optionD|answerIndex
+q-sci-1|sci-m1|Which organ pumps blood in the human body?|Brain|Lungs|Heart|Liver|2
+q-sci-2|sci-m1|Which part of the body helps you see?|Ears|Eyes|Nose|Hands|1
+q-sci-3|sci-m1|Which system helps the body breathe?|Digestive system|Respiratory system|Skeletal system|Nervous system|1
+q-math-1|math-m1|What is 8 plus 7?|13|14|15|16|2
+q-math-2|math-m1|Which number is even?|3|5|8|11|2
+q-fil-1|fil-m1|Ano ang tawag sa pangunahing diwa ng binasa?|Tauhan|Paksa|Pamagat|Tagpuan|1
+q-eng-1|eng-m1|Which word means the same as happy?|Sad|Glad|Angry|Tired|1

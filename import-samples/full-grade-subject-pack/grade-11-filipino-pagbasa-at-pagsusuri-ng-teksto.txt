@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=FILIPINO
+TITLE=Grade 11 FILIPINO Module: Pagbasa at Pagsusuri ng Teksto
+DESCRIPTION=Grade 11 FILIPINO lesson about Pagbasa at Pagsusuri ng Teksto; students learn to suriin ang layunin, tono, at ebidensiya sa teksto.
+
+CONTENT_START
+FILIPINO - Grade 11: Pagbasa at Pagsusuri ng Teksto
+
+Learning Goals
+1. Understand the main idea of Pagbasa at Pagsusuri ng Teksto.
+2. Practice how to suriin ang layunin, tono, at ebidensiya sa teksto.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 11 learners study Pagbasa at Pagsusuri ng Teksto. In this lesson, students learn to suriin ang layunin, tono, at ebidensiya sa teksto. The key term is "ebidensiya", which means patunay na sumusuporta sa pahayag.
+
+Important Example
+Datos mula sa isang artikulo is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Basahin ang teksto.
+2. Hanapin ang pahayag.
+3. Suriin ang patunay.
+
+Common Mistake to Avoid
+Avoid this misconception: ang opinyon ay laging ebidensiya. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to gumamit ng malinaw na pagbasa, pagsulat, at pagsusuri. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, nakapagsusuri ang mag-aaral ng impormasyon sa teksto.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|suriin ang layunin, tono, at ebidensiya sa teksto|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|ebidensiya|Random guess|Unrelated topic|Page number|A
+3|What does "ebidensiya" mean in this module?|A decoration in the lesson|A classroom rule only|patunay na sumusuporta sa pahayag|A type of quiz score|C
+4|Which example fits the lesson topic?|datos mula sa isang artikulo|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|ang opinyon ay laging ebidensiya|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|basahin ang teksto|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "basahin ang teksto"?|hanapin ang pahayag|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|suriin ang patunay|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|nakapagsusuri ang mag-aaral ng impormasyon sa teksto|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this FILIPINO lesson useful for Grade 11?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

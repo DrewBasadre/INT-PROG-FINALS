@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=SCIENCE
+TITLE=Kindergarten SCIENCE Module: My Senses and the Weather
+DESCRIPTION=Kindergarten SCIENCE lesson about My Senses and the Weather; students learn to observe the world using senses and simple weather words.
+
+CONTENT_START
+SCIENCE - Kindergarten: My Senses and the Weather
+
+Learning Goals
+1. Understand the main idea of My Senses and the Weather.
+2. Practice how to observe the world using senses and simple weather words.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Kindergarten learners study My Senses and the Weather. In this lesson, students learn to observe the world using senses and simple weather words. The key term is "observation", which means information gathered by using the senses.
+
+Important Example
+Noticing that the sky is cloudy and the air feels cool is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Look carefully.
+2. Describe what you notice.
+3. Record the weather word.
+
+Common Mistake to Avoid
+Avoid this misconception: scientists only guess and do not observe. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to observe evidence and explain natural patterns. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can describe sunny, rainy, cloudy, and windy days.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|observe the world using senses and simple weather words|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|observation|Random guess|Unrelated topic|Page number|A
+3|What does "observation" mean in this module?|A decoration in the lesson|A classroom rule only|information gathered by using the senses|A type of quiz score|C
+4|Which example fits the lesson topic?|noticing that the sky is cloudy and the air feels cool|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|scientists only guess and do not observe|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|look carefully|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "look carefully"?|describe what you notice|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|record the weather word|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can describe sunny, rainy, cloudy, and windy days|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this SCIENCE lesson useful for Kindergarten?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

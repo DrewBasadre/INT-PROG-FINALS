@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=ENGLISH
+TITLE=Grade 9 ENGLISH Module: Informational Texts
+DESCRIPTION=Grade 9 ENGLISH lesson about Informational Texts; students learn to analyze headings, facts, and text structures.
+
+CONTENT_START
+ENGLISH - Grade 9: Informational Texts
+
+Learning Goals
+1. Understand the main idea of Informational Texts.
+2. Practice how to analyze headings, facts, and text structures.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 9 learners study Informational Texts. In this lesson, students learn to analyze headings, facts, and text structures. The key term is "text structure", which means the way information is organized.
+
+Important Example
+Cause and effect in an article about floods is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Preview headings.
+2. Identify key facts.
+3. Name the structure.
+
+Common Mistake to Avoid
+Avoid this misconception: headings are not part of informational text. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to read, write, and communicate ideas clearly. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can read informational texts efficiently.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|analyze headings, facts, and text structures|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|text structure|Random guess|Unrelated topic|Page number|A
+3|What does "text structure" mean in this module?|A decoration in the lesson|A classroom rule only|the way information is organized|A type of quiz score|C
+4|Which example fits the lesson topic?|cause and effect in an article about floods|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|headings are not part of informational text|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|preview headings|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "preview headings"?|identify key facts|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|name the structure|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can read informational texts efficiently|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this ENGLISH lesson useful for Grade 9?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

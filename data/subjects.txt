@@ -1,0 +1,5 @@
+# id|name|colorHex
+mathematics|MATHEMATICS|#22C55E
+science|SCIENCE|#4F7EF5
+filipino|FILIPINO|#FF7043
+english|ENGLISH|#7C3AED

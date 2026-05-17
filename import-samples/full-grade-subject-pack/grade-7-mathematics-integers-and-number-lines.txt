@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=MATHEMATICS
+TITLE=Grade 7 MATHEMATICS Module: Integers and Number Lines
+DESCRIPTION=Grade 7 MATHEMATICS lesson about Integers and Number Lines; students learn to add, subtract, and compare positive and negative numbers.
+
+CONTENT_START
+MATHEMATICS - Grade 7: Integers and Number Lines
+
+Learning Goals
+1. Understand the main idea of Integers and Number Lines.
+2. Practice how to add, subtract, and compare positive and negative numbers.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 7 learners study Integers and Number Lines. In this lesson, students learn to add, subtract, and compare positive and negative numbers. The key term is "integer", which means a whole number, its opposite, or zero.
+
+Important Example
+-3 is three units left of zero is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Locate zero.
+2. Move right for positive values.
+3. Move left for negative values.
+
+Common Mistake to Avoid
+Avoid this misconception: a negative number is always larger than zero. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to solve problems accurately and explain each step. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can model integer operations on a number line.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|add, subtract, and compare positive and negative numbers|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|integer|Random guess|Unrelated topic|Page number|A
+3|What does "integer" mean in this module?|A decoration in the lesson|A classroom rule only|a whole number, its opposite, or zero|A type of quiz score|C
+4|Which example fits the lesson topic?|-3 is three units left of zero|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|a negative number is always larger than zero|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|locate zero|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "locate zero"?|move right for positive values|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|move left for negative values|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can model integer operations on a number line|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this MATHEMATICS lesson useful for Grade 7?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

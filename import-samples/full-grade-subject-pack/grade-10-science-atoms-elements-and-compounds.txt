@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=SCIENCE
+TITLE=Grade 10 SCIENCE Module: Atoms, Elements, and Compounds
+DESCRIPTION=Grade 10 SCIENCE lesson about Atoms, Elements, and Compounds; students learn to describe matter using particles and chemical symbols.
+
+CONTENT_START
+SCIENCE - Grade 10: Atoms, Elements, and Compounds
+
+Learning Goals
+1. Understand the main idea of Atoms, Elements, and Compounds.
+2. Practice how to describe matter using particles and chemical symbols.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 10 learners study Atoms, Elements, and Compounds. In this lesson, students learn to describe matter using particles and chemical symbols. The key term is "element", which means a pure substance made of one kind of atom.
+
+Important Example
+Oxygen represented by the symbol O is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Identify the particles.
+2. Read the symbol or formula.
+3. Classify element or compound.
+
+Common Mistake to Avoid
+Avoid this misconception: a compound contains only one kind of atom. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to observe evidence and explain natural patterns. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can distinguish elements from compounds.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|describe matter using particles and chemical symbols|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|element|Random guess|Unrelated topic|Page number|A
+3|What does "element" mean in this module?|A decoration in the lesson|A classroom rule only|a pure substance made of one kind of atom|A type of quiz score|C
+4|Which example fits the lesson topic?|oxygen represented by the symbol O|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|a compound contains only one kind of atom|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|identify the particles|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "identify the particles"?|read the symbol or formula|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|classify element or compound|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can distinguish elements from compounds|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this SCIENCE lesson useful for Grade 10?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

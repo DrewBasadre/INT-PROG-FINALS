@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=ENGLISH
+TITLE=Grade 4 ENGLISH Module: Main Idea and Details
+DESCRIPTION=Grade 4 ENGLISH lesson about Main Idea and Details; students learn to find the central idea and supporting information.
+
+CONTENT_START
+ENGLISH - Grade 4: Main Idea and Details
+
+Learning Goals
+1. Understand the main idea of Main Idea and Details.
+2. Practice how to find the central idea and supporting information.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 4 learners study Main Idea and Details. In this lesson, students learn to find the central idea and supporting information. The key term is "main idea", which means the most important thought in a text.
+
+Important Example
+A paragraph about why trees are helpful is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Read the whole text.
+2. Ask what it is mostly about.
+3. Find details that support it.
+
+Common Mistake to Avoid
+Avoid this misconception: a detail is always more important than the main idea. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to read, write, and communicate ideas clearly. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can distinguish main idea from details.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|find the central idea and supporting information|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|main idea|Random guess|Unrelated topic|Page number|A
+3|What does "main idea" mean in this module?|A decoration in the lesson|A classroom rule only|the most important thought in a text|A type of quiz score|C
+4|Which example fits the lesson topic?|a paragraph about why trees are helpful|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|a detail is always more important than the main idea|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|read the whole text|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "read the whole text"?|ask what it is mostly about|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|find details that support it|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can distinguish main idea from details|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this ENGLISH lesson useful for Grade 4?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

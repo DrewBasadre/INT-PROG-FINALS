@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=SCIENCE
+TITLE=Grade 11 SCIENCE Module: Genetics and Heredity
+DESCRIPTION=Grade 11 SCIENCE lesson about Genetics and Heredity; students learn to explain how traits are passed from parents to offspring.
+
+CONTENT_START
+SCIENCE - Grade 11: Genetics and Heredity
+
+Learning Goals
+1. Understand the main idea of Genetics and Heredity.
+2. Practice how to explain how traits are passed from parents to offspring.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 11 learners study Genetics and Heredity. In this lesson, students learn to explain how traits are passed from parents to offspring. The key term is "gene", which means a unit of heredity that influences a trait.
+
+Important Example
+Eye color being inherited from parents is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Identify the trait.
+2. Connect it to inherited information.
+3. Predict possible outcomes.
+
+Common Mistake to Avoid
+Avoid this misconception: all traits come only from the environment. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to observe evidence and explain natural patterns. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can describe inherited and acquired traits.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|explain how traits are passed from parents to offspring|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|gene|Random guess|Unrelated topic|Page number|A
+3|What does "gene" mean in this module?|A decoration in the lesson|A classroom rule only|a unit of heredity that influences a trait|A type of quiz score|C
+4|Which example fits the lesson topic?|eye color being inherited from parents|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|all traits come only from the environment|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|identify the trait|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "identify the trait"?|connect it to inherited information|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|predict possible outcomes|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can describe inherited and acquired traits|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this SCIENCE lesson useful for Grade 11?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=ENGLISH
+TITLE=Grade 5 ENGLISH Module: Figurative Language
+DESCRIPTION=Grade 5 ENGLISH lesson about Figurative Language; students learn to recognize simile, metaphor, and personification.
+
+CONTENT_START
+ENGLISH - Grade 5: Figurative Language
+
+Learning Goals
+1. Understand the main idea of Figurative Language.
+2. Practice how to recognize simile, metaphor, and personification.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 5 learners study Figurative Language. In this lesson, students learn to recognize simile, metaphor, and personification. The key term is "simile", which means a comparison using like or as.
+
+Important Example
+The cloud is like cotton. is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Read the phrase.
+2. Identify the comparison.
+3. Explain the meaning.
+
+Common Mistake to Avoid
+Avoid this misconception: figurative language is always literal. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to read, write, and communicate ideas clearly. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can interpret common figurative language.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|recognize simile, metaphor, and personification|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|simile|Random guess|Unrelated topic|Page number|A
+3|What does "simile" mean in this module?|A decoration in the lesson|A classroom rule only|a comparison using like or as|A type of quiz score|C
+4|Which example fits the lesson topic?|The cloud is like cotton.|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|figurative language is always literal|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|read the phrase|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "read the phrase"?|identify the comparison|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|explain the meaning|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can interpret common figurative language|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this ENGLISH lesson useful for Grade 5?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

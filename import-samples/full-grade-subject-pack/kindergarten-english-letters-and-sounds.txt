@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=ENGLISH
+TITLE=Kindergarten ENGLISH Module: Letters and Sounds
+DESCRIPTION=Kindergarten ENGLISH lesson about Letters and Sounds; students learn to identify letters, sounds, and simple words.
+
+CONTENT_START
+ENGLISH - Kindergarten: Letters and Sounds
+
+Learning Goals
+1. Understand the main idea of Letters and Sounds.
+2. Practice how to identify letters, sounds, and simple words.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Kindergarten learners study Letters and Sounds. In this lesson, students learn to identify letters, sounds, and simple words. The key term is "letter sound", which means the sound a letter represents.
+
+Important Example
+The sound /m/ in moon is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Look at the letter.
+2. Say the sound.
+3. Blend it with another sound.
+
+Common Mistake to Avoid
+Avoid this misconception: letters never stand for sounds. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to read, write, and communicate ideas clearly. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can read and say basic words.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|identify letters, sounds, and simple words|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|letter sound|Random guess|Unrelated topic|Page number|A
+3|What does "letter sound" mean in this module?|A decoration in the lesson|A classroom rule only|the sound a letter represents|A type of quiz score|C
+4|Which example fits the lesson topic?|the sound /m/ in moon|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|letters never stand for sounds|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|look at the letter|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "look at the letter"?|say the sound|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|blend it with another sound|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can read and say basic words|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this ENGLISH lesson useful for Kindergarten?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

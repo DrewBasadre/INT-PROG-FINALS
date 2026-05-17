@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=MATHEMATICS
+TITLE=Grade 12 MATHEMATICS Module: Pre-Calculus Readiness
+DESCRIPTION=Grade 12 MATHEMATICS lesson about Pre-Calculus Readiness; students learn to analyze functions, graphs, and rates of change.
+
+CONTENT_START
+MATHEMATICS - Grade 12: Pre-Calculus Readiness
+
+Learning Goals
+1. Understand the main idea of Pre-Calculus Readiness.
+2. Practice how to analyze functions, graphs, and rates of change.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 12 learners study Pre-Calculus Readiness. In this lesson, students learn to analyze functions, graphs, and rates of change. The key term is "rate of change", which means how much one quantity changes compared with another.
+
+Important Example
+A line rising 3 units for every 1 unit right has rate of change 3 is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Read the axes.
+2. Compare changes in y and x.
+3. Describe the pattern.
+
+Common Mistake to Avoid
+Avoid this misconception: a graph cannot show a relationship between quantities. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to solve problems accurately and explain each step. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can connect graphs, equations, and real situations.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|analyze functions, graphs, and rates of change|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|rate of change|Random guess|Unrelated topic|Page number|A
+3|What does "rate of change" mean in this module?|A decoration in the lesson|A classroom rule only|how much one quantity changes compared with another|A type of quiz score|C
+4|Which example fits the lesson topic?|a line rising 3 units for every 1 unit right has rate of change 3|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|a graph cannot show a relationship between quantities|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|read the axes|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "read the axes"?|compare changes in y and x|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|describe the pattern|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can connect graphs, equations, and real situations|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this MATHEMATICS lesson useful for Grade 12?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

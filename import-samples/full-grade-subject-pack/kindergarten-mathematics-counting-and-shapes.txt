@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=MATHEMATICS
+TITLE=Kindergarten MATHEMATICS Module: Counting and Shapes
+DESCRIPTION=Kindergarten MATHEMATICS lesson about Counting and Shapes; students learn to count objects from 1 to 20 and name basic shapes.
+
+CONTENT_START
+MATHEMATICS - Kindergarten: Counting and Shapes
+
+Learning Goals
+1. Understand the main idea of Counting and Shapes.
+2. Practice how to count objects from 1 to 20 and name basic shapes.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Kindergarten learners study Counting and Shapes. In this lesson, students learn to count objects from 1 to 20 and name basic shapes. The key term is "number", which means a symbol that tells how many objects there are.
+
+Important Example
+Counting five pencils before writing the number 5 is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Count each object once.
+2. Match the count to a numeral.
+3. Name the shape you see.
+
+Common Mistake to Avoid
+Avoid this misconception: a triangle can have four sides. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to solve problems accurately and explain each step. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can count, compare, and name circles, squares, triangles, and rectangles.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|count objects from 1 to 20 and name basic shapes|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|number|Random guess|Unrelated topic|Page number|A
+3|What does "number" mean in this module?|A decoration in the lesson|A classroom rule only|a symbol that tells how many objects there are|A type of quiz score|C
+4|Which example fits the lesson topic?|counting five pencils before writing the number 5|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|a triangle can have four sides|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|count each object once|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "count each object once"?|match the count to a numeral|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|name the shape you see|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can count, compare, and name circles, squares, triangles, and rectangles|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this MATHEMATICS lesson useful for Kindergarten?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

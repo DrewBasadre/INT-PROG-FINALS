@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=FILIPINO
+TITLE=Grade 9 FILIPINO Module: Retorika at Pangangatwiran
+DESCRIPTION=Grade 9 FILIPINO lesson about Retorika at Pangangatwiran; students learn to gumamit ng pahayag na may malinaw na dahilan.
+
+CONTENT_START
+FILIPINO - Grade 9: Retorika at Pangangatwiran
+
+Learning Goals
+1. Understand the main idea of Retorika at Pangangatwiran.
+2. Practice how to gumamit ng pahayag na may malinaw na dahilan.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 9 learners study Retorika at Pangangatwiran. In this lesson, students learn to gumamit ng pahayag na may malinaw na dahilan. The key term is "tesis", which means pangunahing paninindigan sa isang sulatin.
+
+Important Example
+Dapat pangalagaan ang kalikasan dahil ito ay tahanan ng buhay is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Sabihin ang paninindigan.
+2. Magbigay ng dahilan.
+3. Suportahan ng halimbawa.
+
+Common Mistake to Avoid
+Avoid this misconception: ang argumento ay walang ebidensiya. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to gumamit ng malinaw na pagbasa, pagsulat, at pagsusuri. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, nakabubuo ang mag-aaral ng simpleng argumento.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|gumamit ng pahayag na may malinaw na dahilan|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|tesis|Random guess|Unrelated topic|Page number|A
+3|What does "tesis" mean in this module?|A decoration in the lesson|A classroom rule only|pangunahing paninindigan sa isang sulatin|A type of quiz score|C
+4|Which example fits the lesson topic?|dapat pangalagaan ang kalikasan dahil ito ay tahanan ng buhay|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|ang argumento ay walang ebidensiya|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|sabihin ang paninindigan|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "sabihin ang paninindigan"?|magbigay ng dahilan|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|suportahan ng halimbawa|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|nakabubuo ang mag-aaral ng simpleng argumento|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this FILIPINO lesson useful for Grade 9?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

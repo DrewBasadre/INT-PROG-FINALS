@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=SCIENCE
+TITLE=Grade 7 SCIENCE Module: Cells and Microscopes
+DESCRIPTION=Grade 7 SCIENCE lesson about Cells and Microscopes; students learn to identify cells as basic units of life.
+
+CONTENT_START
+SCIENCE - Grade 7: Cells and Microscopes
+
+Learning Goals
+1. Understand the main idea of Cells and Microscopes.
+2. Practice how to identify cells as basic units of life.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 7 learners study Cells and Microscopes. In this lesson, students learn to identify cells as basic units of life. The key term is "cell", which means the smallest unit of a living thing.
+
+Important Example
+Viewing onion skin cells under a microscope is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Prepare a slide.
+2. Use the microscope carefully.
+3. Draw what you observe.
+
+Common Mistake to Avoid
+Avoid this misconception: all cells are large enough to see without tools. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to observe evidence and explain natural patterns. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can compare basic plant and animal cell parts.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|identify cells as basic units of life|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|cell|Random guess|Unrelated topic|Page number|A
+3|What does "cell" mean in this module?|A decoration in the lesson|A classroom rule only|the smallest unit of a living thing|A type of quiz score|C
+4|Which example fits the lesson topic?|viewing onion skin cells under a microscope|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|all cells are large enough to see without tools|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|prepare a slide|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "prepare a slide"?|use the microscope carefully|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|draw what you observe|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can compare basic plant and animal cell parts|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this SCIENCE lesson useful for Grade 7?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END

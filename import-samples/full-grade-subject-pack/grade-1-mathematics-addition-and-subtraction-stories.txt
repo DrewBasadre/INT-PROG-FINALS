@@ -1,0 +1,49 @@
+# LIKHA module import file
+# Load this through Module Library > Import Module+Quiz.
+
+SUBJECT=MATHEMATICS
+TITLE=Grade 1 MATHEMATICS Module: Addition and Subtraction Stories
+DESCRIPTION=Grade 1 MATHEMATICS lesson about Addition and Subtraction Stories; students learn to solve simple joining and taking-away problems.
+
+CONTENT_START
+MATHEMATICS - Grade 1: Addition and Subtraction Stories
+
+Learning Goals
+1. Understand the main idea of Addition and Subtraction Stories.
+2. Practice how to solve simple joining and taking-away problems.
+3. Use examples to explain the lesson in your own words.
+4. Check common mistakes before answering the quiz.
+
+Core Lesson
+This module helps Grade 1 learners study Addition and Subtraction Stories. In this lesson, students learn to solve simple joining and taking-away problems. The key term is "sum", which means the answer when two groups are added.
+
+Important Example
+3 mangoes plus 2 mangoes makes 5 mangoes is a helpful example because it shows how the idea appears in a real classroom task.
+
+Step-by-Step Study Guide
+1. Read the story.
+2. Choose add or subtract.
+3. Write the number sentence.
+
+Common Mistake to Avoid
+Avoid this misconception: subtraction always makes a number bigger. A careful learner checks the definition, reads the example, and explains why the answer makes sense.
+
+Academic Skill
+This lesson strengthens the ability to solve problems accurately and explain each step. Students should practice by reading the key term, explaining the example, and answering the review questions honestly.
+
+Expected Output
+After completing this module, students can model and solve one-step number stories.
+CONTENT_END
+
+QUIZ_START
+1|What is the main focus of this module?|Memorizing unrelated facts|solve simple joining and taking-away problems|Skipping practice activities|Changing the subject title|B
+2|Which key term is explained in the lesson?|sum|Random guess|Unrelated topic|Page number|A
+3|What does "sum" mean in this module?|A decoration in the lesson|A classroom rule only|the answer when two groups are added|A type of quiz score|C
+4|Which example fits the lesson topic?|3 mangoes plus 2 mangoes makes 5 mangoes|Ignoring the instructions|Deleting the lesson file|Choosing answers without reading|A
+5|Which idea is a misconception from the lesson?|subtraction always makes a number bigger|Students should read carefully|Practice helps learning|Examples can clarify ideas|A
+6|What is the first useful step when working on this lesson?|read the story|Close the module|Skip the examples|Submit without answering|A
+7|What should come after "read the story"?|choose add or subtract|Erase the activity|Change the subject|Ignore the question|A
+8|Which action helps finish the learning task?|write the number sentence|Avoid checking the work|Guess every item|Leave the answer blank|A
+9|What should a student be able to do after this module?|students can model and solve one-step number stories|Forget the lesson|Use no examples|Avoid all practice|A
+10|Why is this MATHEMATICS lesson useful for Grade 1?|It builds a skill students can use in class|It removes the need to study|It replaces all subjects|It has no connection to learning|A
+QUIZ_END
